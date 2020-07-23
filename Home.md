@@ -14,3 +14,8 @@ The REST API is a fully featured north- and south-bound API that supports multip
 ## Releases Supported:
  - This base class supports all currently GA releases of Orchestrator
 
+## Code Impact Assessment
+This module has no direct functions that can change the configuration of an SD-WAN. It provides basic operations to authenticate a user and establish a communication session to the specified Orchestrator
+
+
+
