@@ -22,5 +22,8 @@ The REST API is a fully featured north- and south-bound API that supports multip
 This module has no direct functions that can change the configuration of an SD-WAN. It provides basic operations to authenticate a user and establish a communication session to the specified Orchestrator
 
 ## websocket_client.html
-Orchestrator Notification Service supports a number of transport options for streaming alarms or audit log events to subscribers. The websocket option requires the subscriber to initiate the websocket connection. The websocket_client.html file contains client stub code for initiating the websocket session to the target Orchestrator. The README-websocket file contains instructions and details on how to use this code.
+Orchestrator Notification Service supports a number of transport options for streaming alarms or audit log events to subscribers. The websocket option requires the subscriber to initiate the websocket connection. The websocket_client.html file contains client stub code for testing websockets in a browser and initiating the websocket session to the target Orchestrator. The README-websocket file contains instructions and details on how to use this code.
+
+## websocket_nodeClient.js
+Orchestrator Notification Service supports a number of transport options for streaming alarms or audit log events to subscribers. The websocket option requires the subscriber to initiate the websocket connection. The websocket_nodeClient.js file contains node.js client code for initiating a websocket session to the target Orchestrator and issuing various requests over that websocket.
  
