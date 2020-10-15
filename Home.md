@@ -26,4 +26,6 @@ Orchestrator Notification Service supports a number of transport options for str
 
 ## websocket_nodeClient.js
 Orchestrator Notification Service supports a number of transport options for streaming alarms or audit log events to subscribers. The websocket option requires the subscriber to initiate the websocket connection. The websocket_nodeClient.js file contains node.js client code for initiating a websocket session to the target Orchestrator and issuing various requests over that websocket.  The README-websocket file contains instructions and details on how to use this code.
- 
+
+## ansible_example.yml
+The Orchestrator REST API is a fully featured north- and south-bound API that supports multiple operations on the SD-WAN and with third parties. This file provides Ansible samples for login, logout, get, post, and put operations.  Comments in the file outline general usage as applicable.  See the Swagger API documentation (In Orchestrator GUI> Support> REST APIs) on your specific Orchestrator instance for API details.
